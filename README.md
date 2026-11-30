@@ -111,4 +111,22 @@ com.ems.EmsApplication
 ## Application Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+<img width="1308" height="882" alt="Screenshot 2026-11-30 093715" src="https://github.com/user-attachments/assets/8da3790e-44aa-4bb4-b9d5-c33c71505142" />
+
+### Add Employee
+<img width="1232" height="802" alt="add_employee" src="https://github.com/user-attachments/assets/b5559bf5-13ce-4ccf-9b2c-f8faef15d49b" />
+
+### View Employee
+<img width="1232" height="802" alt="view_employee" src="https://github.com/user-attachments/assets/33977f6c-0c00-4051-8853-2d051ea1a202" />
+
+### Update Employee
+<img width="1232" height="852" alt="update_employee" src="https://github.com/user-attachments/assets/acd9e725-b089-4191-b73c-44c65b31f879" />
+
+### Delete Employee
+<img width="1232" height="852" alt="delete_employee" src="https://github.com/user-attachments/assets/8bb627b7-a7c7-4cf2-8900-35380bb7270d" />
+
+### Search Employee
+<img width="1232" height="852" alt="search_employee" src="https://github.com/user-attachments/assets/dd534316-890d-4395-92d8-b81a1f9fd1c4" />
+
+### Department Filter
+<img width="1232" height="852" alt="department_filter" src="https://github.com/user-attachments/assets/66d66301-0e06-4215-a153-2a933dbbe340" />
