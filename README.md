@@ -106,7 +106,22 @@ com.ems.EmsApplication
 |---|---|---|
 | POST | `/api/employees` | Add employee |
 | GET | `/api/employees` | Get all employees |
-| GET | `/api
+| GET | `/api/employees/{id}` | Get employee by ID |
+| GET | `/api/employees/search?name=Rahul` | Search employees by name |
+| PUT | `/api/employees/{id}` | Update employee |
+| DELETE | `/api/employees/{id}` | Delete employee |
+
+## Future Improvements
+
+- User authentication and authorization
+- Advanced reporting
+- Improved dashboard analytics
+
+## Author
+
+**Guddu Kumar**
+
+Java Developer | Spring Boot | MySQL
 
 ## Application Screenshots
 
