@@ -107,3 +107,8 @@ com.ems.EmsApplication
 | POST | `/api/employees` | Add employee |
 | GET | `/api/employees` | Get all employees |
 | GET | `/api
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
