@@ -1,0 +1,36 @@
+
+### Add New Employee
+POST http://localhost:8080/api/employees
+Content-Type: application/json
+
+{
+  "firstName": "Rohit",
+  "lastName": "Verma",
+  "email": "rohit.verma@gmail.com",
+  "phone": "9876543213",
+  "department": "IT",
+  "designation": "Software Developer",
+  "salary": 35000,
+  "joiningDate": "2026-04-10"
+}
+
+### Get All Employees
+GET http://localhost:8080/api/employees
+Accept: application/json
+
+
+
+### Update Employee
+PUT http://localhost:8080/api/employees/21
+Content-Type: application/json
+
+{
+  "firstName": "Rohit",
+  "lastName": "Verma",
+  "email": "rohit.verma@gmail.com",
+  "phone": "9876543213",
+  "department": "IT",
+  "designation": "Senior Java Developer",
+  "salary": 45000,
+  "joiningDate": "2026-04-10"
+}
